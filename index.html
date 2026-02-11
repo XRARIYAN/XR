@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melancholy Muse | Sad Captions by XR ARIYAN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #0a0a14;
+            --secondary-dark: #1a1a2e;
+            --accent-color: #6d597a;
+            --text-primary: #e6e6e6;
+            --text-secondary: #b0b0b0;
+            --highlight: #9d4edd;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            background-color: var(--primary-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(109, 89, 122, 0.05) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(157, 78, 221, 0.05) 0%, transparent 20%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            padding: 30px 0;
+            position: relative;
+            border-bottom: 1px solid rgba(157, 78, 221, 0.1);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--highlight);
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 24px;
+            color: var(--accent-color);
+        }
+
+        .tagline {
+            font-size: 14px;
+            color: var(--text-secondary);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 5px;
+            text-align: center;
+        }
+
+        /* Main Content */
+        .hero-section {
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, #e6e6e6, #9d4edd);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        .author-credit {
+            color: var(--highlight);
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        /* Caption Display */
+        .caption-container {
+            background-color: var(--secondary-dark);
+            border-radius: 12px;
+            padding: 40px;
+            margin: 40px auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(157, 78, 221, 0.1);
+            position: relative;
+            overflow: hidden;
+            min-height: 280px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .caption-container::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, var(--accent-color), var(--highlight));
+        }
+
+        .current-caption {
+            font-size: 28px;
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 0 20px;
+            line-height: 1.4;
+            transition: opacity 0.5s ease;
+        }
+
+        .caption-meta {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 20px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .caption-meta i {
+            margin-right: 8px;
+            color: var(--accent-color);
+        }
+
+        .caption-actions {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            padding: 14px 30px;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            font-family: 'Raleway', sans-serif;
+        }
+
+        .btn-primary {
+            background-color: var(--highlight);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #8a2be2;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(157, 78, 221, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--accent-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(109, 89, 122, 0.2);
+            transform: translateY(-3px);
+        }
+
+        /* Caption Categories */
+        .categories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0 50px;
+        }
+
+        .category-btn {
+            padding: 10px 20px;
+            background-color: var(--secondary-dark);
+            border: 1px solid rgba(157, 78, 221, 0.1);
+            border-radius: 50px;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .category-btn.active, .category-btn:hover {
+            background-color: var(--highlight);
+            color: white;
+            border-color: var(--highlight);
+        }
+
+        /* Caption History */
+        .history-section {
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(157, 78, 221, 0.1);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 32px;
+            margin-bottom: 30px;
+            text-align: center;
+            color: var(--text-primary);
+        }
+
+        .history-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .history-card {
+            background-color: var(--secondary-dark);
+            border-radius: 10px;
+            padding: 25px;
+            border-left: 4px solid var(--accent-color);
+            transition: transform 0.3s ease;
+        }
+
+        .history-card:hover {
+            transform: translateY(-5px);
+            border-left-color: var(--highlight);
+        }
+
+        .history-text {
+            font-size: 16px;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .history-date {
+            font-size: 14px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+        }
+
+        .history-date i {
+            margin-right: 8px;
+            color: var(--accent-color);
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 80px;
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid rgba(157, 78, 221, 0.1);
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo span {
+            color: var(--highlight);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .social-links a {
+            color: var(--text-secondary);
+            font-size: 20px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--highlight);
+        }
+
+        .copyright {
+            margin-top: 20px;
+        }
+
+        /* Animation for new captions */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 36px;
+            }
+            
+            .current-caption {
+                font-size: 22px;
+            }
+            
+            .caption-container {
+                padding: 30px 20px;
+            }
+            
+            .caption-actions {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 28px;
+            }
+            
+            .current-caption {
+                font-size: 18px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .logo {
+                margin-bottom: 15px;
+            }
+            
+            .history-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">
+                    <i class="fas fa-cloud-moon"></i>
+                    Melancholy<span>Muse</span>
+                </a>
+                <div class="tagline">Sad Captions by XR ARIYAN</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-section">
+            <h1 class="hero-title">Whispers of the Wounded Heart</h1>
+            <p class="hero-subtitle">Discover and generate poignant, heartfelt captions that express the depth of human emotion. Each caption is crafted with melancholic beauty by <span class="author-credit">XR ARIYAN</span>.</p>
+        </section>
+
+        <section class="categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="love">Lost Love</button>
+            <button class="category-btn" data-category="loneliness">Loneliness</button>
+            <button class="category-btn" data-category="reflection">Reflection</button>
+            <button class="category-btn" data-category="time">Passing Time</button>
+            <button class="category-btn" data-category="hope">Faint Hope</button>
+        </section>
+
+        <section class="caption-container">
+            <div class="current-caption fade-in" id="currentCaption">
+                "Sometimes the silence between us speaks louder than any words ever could."
+            </div>
+            <div class="caption-meta">
+                <i class="fas fa-heart"></i>
+                <span>Category: <span id="captionCategory">Lost Love</span></span>
+                <span style="margin: 0 15px;">|</span>
+                <i class="fas fa-calendar"></i>
+                <span>Generated: <span id="captionDate">Just now</span></span>
+            </div>
+            <div class="caption-actions">
+                <button class="btn btn-primary" id="generateBtn">
+                    <i class="fas fa-plus-circle"></i> Generate New Caption
+                </button>
+                <button class="btn btn-secondary" id="copyBtn">
+                    <i class="fas fa-copy"></i> Copy to Clipboard
+                </button>
+            </div>
+        </section>
+
+        <section class="history-section">
+            <h2 class="section-title">Recently Generated Captions</h2>
+            <div class="history-grid" id="historyGrid">
+                <!-- Caption history will be populated by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Melancholy<span>Muse</span></div>
+            <p class="tagline">Sad Captions by XR ARIYAN</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-pinterest"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="copyright">&copy; 2023 Melancholy Muse. All captions created by XR ARIYAN.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Sad captions database by category
+        const captions = {
+            all: [
+                "Sometimes the silence between us speaks louder than any words ever could.",
+                "I built a home in your heart, only to find it was just a temporary rental.",
+                "The echoes of your laughter still haunt the empty hallways of my mind.",
+                "I miss the person I was when I was with you more than I miss you.",
+                "My heart is a museum of memories I'm too afraid to visit.",
+                "The saddest people always try their hardest to make people happy.",
+                "I've become so good at saying 'I'm okay' that I almost believe it myself.",
+                "The tears I cry today will be the strength I feel tomorrow.",
+                "Sometimes you have to accept that some people are only part of your story, not your whole book.",
+                "The hardest goodbyes are the ones that are never said."
+            ],
+            love: [
+                "Loving you was like trying to hold onto smoke—beautiful but impossible to keep.",
+                "We were a beautiful tragedy, a masterpiece painted with tears.",
+                "You taught me how to love, then left before I could show you what I learned.",
+                "My heart still searches for you in crowds, even though my mind knows you're gone.",
+                "The hardest part about losing you was losing the future we imagined together.",
+                "I fell in love with your potential, but your reality walked away.",
+                "You were my favorite 'what if' in a sea of 'what could have been'.",
+                "Some love stories aren't meant to last forever, but they're still beautiful while they do.",
+                "I didn't lose you. You were never mine to begin with.",
+                "The spaces between my fingers are exactly where yours used to fit."
+            ],
+            loneliness: [
+                "The loneliest feeling is being surrounded by people but feeling completely alone.",
+                "My silence isn't empty—it's full of answers I never gave.",
+                "Sometimes I sit in the dark and listen to my own heartbeat, just to remind myself I'm still here.",
+                "The emptiness echoes louder than any noise ever could.",
+                "I've built walls not to keep people out, but to see who cares enough to break them down.",
+                "Loneliness is when you realize the person you want to talk to is the reason you're sad.",
+                "My shadow is my only constant companion in this journey of solitude.",
+                "The deepest wounds are the ones no one can see.",
+                "Sometimes the person everyone is dying to meet is the person you're dying inside to be.",
+                "I'm not alone, but I am lonely—and there's a world of difference between the two."
+            ],
+            reflection: [
+                "I'm not who I was, but I'm not yet who I'll become—and that's the hardest place to be.",
+                "The mirror shows my face, but my eyes tell a different story.",
+                "Sometimes I wonder if I'm healing or just getting used to the pain.",
+                "Growth is painful. Change is painful. But nothing is as painful as staying stuck somewhere you don't belong.",
+                "My past self looks at me through the rearview mirror, wondering why I left her behind.",
+                "The most beautiful people are those who have known defeat, known suffering, and found their way out of the depths.",
+                "I am a mosaic of everyone I've ever loved, even for a heartbeat.",
+                "Some days I am made of steel and grace; other days, I am made of tears and fears.",
+                "The person I am tonight is not the person I'll be tomorrow, and that gives me hope.",
+                "Healing isn't about forgetting; it's about remembering without the pain."
+            ],
+            time: [
+                "Time doesn't heal all wounds; it just teaches us how to live with the scars.",
+                "The clock keeps ticking, but my heart remains stuck in a moment that no longer exists.",
+                "Nostalgia is a beautiful ache for a time that can never be reclaimed.",
+                "The days are long, but the years are short—especially the ones I spent loving you.",
+                "I'm running out of memories where you don't hurt me.",
+                "Time is the most relentless thief, stealing moments we can never get back.",
+                "The future I planned for us is now just a ghost town of dreams.",
+                "Every sunset reminds me that another day has passed without you.",
+                "Moments become memories, memories become lessons, and lessons become wisdom.",
+                "I keep waiting for time to do its magic, but some wounds are immune to its spell."
+            ],
+            hope: [
+                "Even the darkest night will end and the sun will rise.",
+                "The stars can't shine without darkness, and neither can we.",
+                "Hope is the delicate thread that keeps my heart from completely unraveling.",
+                "Sometimes the most beautiful flowers grow from the deepest cracks in the pavement.",
+                "I'm not okay today, but I have hope that I will be someday.",
+                "The pain you feel today is the strength you'll feel tomorrow.",
+                "Even broken wings can learn to fly again, just in a different way.",
+                "I'm collecting the pieces of my broken heart and creating a mosaic of resilience.",
+                "The light at the end of the tunnel might be dim, but it's still light.",
+                "Every ending is a new beginning in disguise, even if we can't see it yet."
+            ]
+        };
+
+        // DOM elements
+        const currentCaptionEl = document.getElementById('currentCaption');
+        const captionCategoryEl = document.getElementById('captionCategory');
+        const captionDateEl = document.getElementById('captionDate');
+        const generateBtn = document.getElementById('generateBtn');
+        const copyBtn = document.getElementById('copyBtn');
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const historyGrid = document.getElementById('historyGrid');
+
+        // Current state
+        let currentCategory = 'all';
+        let captionHistory = [];
+
+        // Initialize with a few history items
+        function initializeHistory() {
+            const initialCaptions = [
+                { text: "The echoes of your laughter still haunt the empty hallways of my mind.", category: "loneliness", date: "2 hours ago" },
+                { text: "Loving you was like trying to hold onto smoke—beautiful but impossible to keep.", category: "love", date: "Yesterday" },
+                { text: "Time doesn't heal all wounds; it just teaches us how to live with the scars.", category: "time", date: "3 days ago" },
+                { text: "Even the darkest night will end and the sun will rise.", category: "hope", date: "1 week ago" }
+            ];
+            
+            captionHistory = initialCaptions;
+            updateHistoryDisplay();
+        }
+
+        // Generate a random caption from the current category
+        function generateCaption() {
+            const categoryCaptions = captions[currentCategory];
+            const randomIndex = Math.floor(Math.random() * categoryCaptions.length);
+            const caption = categoryCaptions[randomIndex];
+            
+            // Update display
+            currentCaptionEl.classList.remove('fade-in');
+            void currentCaptionEl.offsetWidth; // Trigger reflow
+            currentCaptionEl.classList.add('fade-in');
+            
+            currentCaptionEl.textContent = `"${caption}"`;
+            
+            // Update category display
+            const categoryDisplayNames = {
+                'all': 'Mixed',
+                'love': 'Lost Love',
+                'loneliness': 'Loneliness',
+                'reflection': 'Reflection',
+                'time': 'Passing Time',
+                'hope': 'Faint Hope'
+            };
+            captionCategoryEl.textContent = categoryDisplayNames[currentCategory];
+            
+            // Update date
+            const now = new Date();
+            captionDateEl.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            
+            // Add to history
+            const historyItem = {
+                text: caption,
+                category: currentCategory,
+                date: 'Just now'
+            };
+            
+            captionHistory.unshift(historyItem);
+            if (captionHistory.length > 6) {
+                captionHistory.pop();
+            }
+            
+            updateHistoryDisplay();
+        }
+
+        // Update the history display
+        function updateHistoryDisplay() {
+            historyGrid.innerHTML = '';
+            
+            captionHistory.forEach(item => {
+                const categoryDisplayNames = {
+                    'all': 'Mixed',
+                    'love': 'Lost Love',
+                    'loneliness': 'Loneliness',
+                    'reflection': 'Reflection',
+                    'time': 'Passing Time',
+                    'hope': 'Faint Hope'
+                };
+                
+                const card = document.createElement('div');
+                card.className = 'history-card';
+                card.innerHTML = `
+                    <p class="history-text">"${item.text}"</p>
+                    <div class="history-date">
+                        <i class="fas fa-tag"></i>
+                        <span>${categoryDisplayNames[item.category]} • ${item.date}</span>
+                    </div>
+                `;
+                historyGrid.appendChild(card);
+            });
+        }
+
+        // Copy current caption to clipboard
+        function copyToClipboard() {
+            const captionText = currentCaptionEl.textContent.replace(/"/g, '');
+            
+            navigator.clipboard.writeText(captionText)
+                .then(() => {
+                    // Visual feedback
+                    const originalText = copyBtn.innerHTML;
+                    copyBtn.innerHTML = '<i class="fas fa-check"></i> Copied!';
+                    copyBtn.style.backgroundColor = '#4CAF50';
+                    
+                    setTimeout(() => {
+                        copyBtn.innerHTML = originalText;
+                        copyBtn.style.backgroundColor = '';
+                    }, 2000);
+                })
+                .catch(err => {
+                    console.error('Failed to copy: ', err);
+                    alert('Failed to copy caption. Please try again.');
+                });
+        }
+
+        // Set up event listeners
+        generateBtn.addEventListener('click', generateCaption);
+        copyBtn.addEventListener('click', copyToClipboard);
+
+        // Category buttons
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Update active button
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                // Update current category
+                currentCategory = btn.getAttribute('data-category');
+                
+                // Generate a caption from the new category
+                generateCaption();
+            });
+        });
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeHistory();
+            
+            // Generate initial caption
+            generateCaption();
+            
+            // Add some visual effects
+            const captions = document.querySelectorAll('.history-card, .caption-container');
+            captions.forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>
